@@ -14,3 +14,7 @@
   * **Rotor (class)** - simulates enigma rotor ( used for encryption )
   * **Enigma (class)** - simulates the whole enigma machine ( can be used without the gui, automatization possible )
     * Utilizes rotors, the reflector and the plugboard
+
+# Warning
+* The project is work in progress, this means the program might (or might not) be buggy after cloning it, depends on the  
+current developement phase.
