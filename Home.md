@@ -10,7 +10,6 @@
   * **I/O** - type in a message and encrypted output will be displayed below
   * **Rotor menu** - setting *rotor* and *reflector* order, setting *ring settings* for rotors.
   * **Plugboard menu** - changing plugboard pairs
-    * Uhr pairs comming soon!
 * **Semantics**
   * **Rotor (class)** - simulates enigma rotor ( used for encryption )
   * **Enigma (class)** - simulates the whole enigma machine ( can be used without the gui, automatization possible )
